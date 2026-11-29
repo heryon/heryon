@@ -1,25 +1,31 @@
 <!-- Banner -->
 <p align="center">
-  <img src="shadow_slave.gif" />
+  <img src="shadow_slave.gif" alt="Shadow Slave banner" />
 </p>
 
----
+<h1 align="center">Heryon Davyd</h1>
 
-![Profile Views](https://komarev.com/ghpvc/?username=heryon)
-
-<h1 align="center">Machine Learning Engineer </h1>
+<p align="center"><strong>Machine Learning Engineer</strong></p>
 
 <p align="center">
-Building intelligent systems that learn, adapt and make decisions.
+  Building intelligent systems that learn, adapt and make decisions.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-purple?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-black?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Autonomous%20Agents-darkgreen?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Reinforcement%20Learning-purple?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="Reinforcement Learning" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-black?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/Autonomous%20Agents-darkgreen?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Autonomous Agents" />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/heryon-davyd">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0003-1281-2858">ORCID</a>
+</p>
+
+## Featured Projects
+
+- **[Project Prometheus](https://github.com/heryon/Project_Prometheus)** — Exploratory research on architectures for adaptive agents and functional consciousness.
+- **[Retail Analytics](https://github.com/heryon/retail-analytics)** — An interactive sales and inventory dashboard for small retailers, with Excel import, stock alerts, and downloadable reports.
 
 ## Tech Stack
 
@@ -27,113 +33,115 @@ Building intelligent systems that learn, adapt and make decisions.
 
 <tr>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="55"/>
+<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="" />
 <br>Python
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=vscode" width="48"/>
-<br>vscode
+<img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="" />
+<br>VS Code
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=pytorch" width="48"/>
+<img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="" />
 <br>PyTorch
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=tensorflow" width="48"/>
+<img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="" />
 <br>TensorFlow
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=opencv" width="48"/>
+<img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="" />
 <br>OpenCV
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=sklearn" width="48"/>
-<br>Scikit-Learn
+<img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="" />
+<br>scikit-learn
 </td>
 </tr>
 
 <tr>
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=fastapi" width="48"/>
+<img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="" />
 <br>FastAPI
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=postgres" width="48"/>
+<img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="" />
 <br>PostgreSQL
 </td>
 
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
+<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="" />
 <br>Docker
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=linux" width="48"/>
+<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="" />
 <br>Linux
 </td>
 
 <td align="center" width="100">
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="56"/>
+  <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="" />
   <br>C#
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=matlab" width="48"/>
-<br>Matlab
+<img src="https://skillicons.dev/icons?i=matlab" width="48" height="48" alt="" />
+<br>MATLAB
 </td>
+</tr>
 
 <tr>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=git" width="48"/>
+<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="" />
 <br>Git
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=unity" width="48"/>
+<img src="https://skillicons.dev/icons?i=unity" width="48" height="48" alt="" />
 <br>Unity
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=blender" width="48"/>
+<img src="https://skillicons.dev/icons?i=blender" width="48" height="48" alt="" />
 <br>Blender
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=androidstudio" width="48"/>
+<img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="" />
 <br>Android Studio
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=notion" width="48"/>
+<img src="https://skillicons.dev/icons?i=notion" width="48" height="48" alt="" />
 <br>Notion
 </td>
 
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="55"/>
+<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="" />
 <br>C++
 </td>
 </tr>
 
 </table>
 
----
-
-## Activity
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=heryon&theme=high-contrast&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=heryon&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak for heryon" />
 </p>
 
----
+![Profile views](https://komarev.com/ghpvc/?username=heryon)
 
-## References
+## Reading &amp; Poetry
+
+<details>
+<summary>References</summary>
 
 > **"But if you have absolutely nothing left to create, then perhaps you create yourself."**  
 > *Carl Gustav Jung*
@@ -144,19 +152,10 @@ Building intelligent systems that learn, adapt and make decisions.
 > **"Love’s tragedy lies in this: the will is infinite, but the execution is limited."**  
 > *William Shakespeare*
 
----
+</details>
 
-## Poems
-
-<div align="center">
-
-## Perseverance, Will and Identity
-
-</div>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
+<details>
+<summary>Perseverance, Will and Identity</summary>
 
 ### *Perseverance (Adapted)*
 <sub>Adapted from **Reverend Insanity** — Chapter 1285</sub>
@@ -186,9 +185,6 @@ Building intelligent systems that learn, adapt and make decisions.
 >
 > This is my own perseverance.
 
-   </td>
-   <td width="50%" valign="top">
-
 ### *Invictus*
 <sub>William Ernest Henley (1888)</sub>
 
@@ -212,22 +208,9 @@ Building intelligent systems that learn, adapt and make decisions.
 > I am the master of my fate,  
 > I am the captain of my soul.
 
-   </td>
-  </tr>
-</table>
-
-<br>
-
-<table align="center">
-  <tr>
-    <td width="100%" valign="top">
-
-<div align="center">
-
 ### *If—*
 <sub>Rudyard Kipling (1895)</sub>
 
-</div>
 
 > If you can keep your head when all about you  
 > Are losing theirs and blaming it on you,  
@@ -265,23 +248,4 @@ Building intelligent systems that learn, adapt and make decisions.
 > Yours is the Earth and everything that’s in it,  
 > And—which is more—you’ll be a Man, my son!
 
-   </td>
-  </tr>
-</table>
-
----
-
-## Social
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/heryon-davyd">
-    <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
-
----
-
-##  GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=heryon&theme=radical&hide_border=true" />
-</p>
+</details>
