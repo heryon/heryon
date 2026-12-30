@@ -39,13 +39,15 @@ These papers outline proposed approaches to decision-making and adaptive agents.
 
 ## Project Atlas · 3D studies
 
-Three Blender scenes from Project Atlas, exploring how points and edges form a globe, a city and a human skull.
+Two Blender animations and a wireframe study rendered from the Model D mesh used in the Atlas mobile app.
 
 <p align="center">
   <img src="assets/atlas-globe.gif" width="32%" alt="Global Network – a rotating globe traced in turquoise" />
   <img src="assets/atlas-city.gif" width="32%" alt="Digital City – a blue street grid builds into a three-dimensional city and dissolves" />
-  <img src="assets/atlas-skull.gif" width="32%" alt="Holographic Skull – a rotating violet mesh reveals the shape of a skull" />
+  <img src="assets/atlas-skull.gif" width="32%" alt="Skull Model D – a violet CT-derived wireframe rotates under a scanning light" />
 </p>
+
+<sub>Model D adapts <a href="https://3d.nih.gov/entries/3DPX-002448">Skull</a> by nevitdilmen (NIH 3D, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The Atlas version removes cervical vertebrae and internal surfaces, simplifies and reorients the mesh, and adds wireframe shading and animation.</sub>
 
 ## Tools I use
 
