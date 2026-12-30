@@ -37,11 +37,22 @@ These papers outline proposed approaches to decision-making and adaptive agents.
 | [When should a model abstain?](https://github.com/heryon/Project_Kairos) | **Kairos** examines how uncertainty, transaction costs and changing market conditions affect the decision to trade. |
 | [How can an agent retain context across interactions?](https://github.com/heryon/Project_Prometheus) | **Prometheus** proposes a persistent state shared by perception, memory, inference and action. |
 
+## Project Atlas · 3D studies
+
+Three Blender scenes from Project Atlas, exploring how points and edges form a globe, a city and a human skull.
+
+<p align="center">
+  <img src="assets/atlas-globe.gif" width="32%" alt="Global Network – a rotating globe traced in turquoise" />
+  <img src="assets/atlas-city.gif" width="32%" alt="Digital City – a blue street grid builds into a three-dimensional city and dissolves" />
+  <img src="assets/atlas-skull.gif" width="32%" alt="Holographic Skull – a rotating violet mesh reveals the shape of a skull" />
+</p>
+
 ## Tools I use
 
 - **Software development** — Python, C#, C++, FastAPI, PostgreSQL, Docker, Git, Linux
 - **Machine learning and vision** — PyTorch, TensorFlow, scikit-learn, OpenCV
 - **Data applications** — pandas, openpyxl, Streamlit, Plotly
+- **3D modeling and animation** — Blender
 
 ---
 
