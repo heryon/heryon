@@ -2,6 +2,11 @@
 
 **Software Developer · Machine Learning Engineer**
 
+<p align="center">
+  <img src="assets/terminal.gif" width="49%" alt="Software development with Python and FastAPI – running tests in a terminal" />
+  <img src="assets/network.gif" width="49%" alt="Machine learning with PyTorch and scikit-learn – signals passing through a neural network" />
+</p>
+
 I build Python applications that help people make decisions from data. In my machine learning research, I explore how agents use memory and how they decide when to act under uncertainty.
 
 [LinkedIn](https://www.linkedin.com/in/heryon-davyd) · [ORCID](https://orcid.org/0009-0003-1281-2858)
